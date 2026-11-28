@@ -1,0 +1,20 @@
+{
+  "name": "PichangaPay · Control de Pichangas",
+  "short_name": "PichangaPay",
+  "description": "App personal sin internet para organizar pichangas, cobrar por jugador con fecha y hora y llevar calendario de partidos.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0D10",
+  "theme_color": "#0B0D10",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
